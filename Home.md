@@ -25,6 +25,7 @@
 `apptainer build ubuntu.sif ubuntu.sandbox`
 
 ### Step 6: run program in the cluster (either in an interactive node or in a batch job)
-`module load apptainer/1.1.5     # include this in your batch job script`
-`apptainer exec /path/to/ubuntu.sif /path/to/<binary.excutable> <options>     # change <binary.excutable> to the program you installed. If the directory is not in $PATH, you may include the full path in front.`
+`module load apptainer/1.1.5`
+`apptainer exec /path/to/ubuntu.sif /path/to/<binary.excutable> <options>`
+Change <binary.excutable> to the program you installed. If the directory is not in $PATH, you may include the full path in front.
 
