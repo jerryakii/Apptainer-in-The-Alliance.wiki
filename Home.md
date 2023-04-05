@@ -23,7 +23,9 @@
 `mkdir /myconda && cd /myconda`
 
 `wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh`
-`bash Miniconda3-latest-Linux-x86_64.sh   # then follow the instruction to install it in /myconda directory`
+
+`bash Miniconda3-latest-Linux-x86_64.sh `
+Then follow the instruction to install it in /myconda directory
 
 ### Step 5: exit the sandbox and convert it to the image file.
 `exit`
